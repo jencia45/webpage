@@ -1,0 +1,5 @@
+# 로컬 전용 비밀/문서 — Vercel 업로드 제외 (환경변수는 프로젝트 설정으로 주입)
+.env*.local
+.env.setup.local.example
+p.md
+PRD.md
